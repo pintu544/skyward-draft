@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.local
+*.tsbuildinfo
+.idea/workspace.xml
+.idea/shelf/
+.DS_Store
