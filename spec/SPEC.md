@@ -1,6 +1,6 @@
 # SPEC — Skyward Draft
 
-The approved event specification is in ../spec/SPEC.md relative to the app root. This file records the local implementation scope Pintu approved on 2026-12-12.
+The approved event specification is in ../spec/SPEC.md relative to the app root. This file records the local implementation scope the maintainer approved on 2026-12-12.
 
 ## Users and outcome
 
